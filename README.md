@@ -193,8 +193,8 @@ Helper logging functions (in `logger` package) emit structured entries for progr
 ## Networks
 
 - `mainnet` – contract: `0xDD9BC35aE942eF0cFa76930954a156B3fF30a4E1`, genesis: `17507487`.
-- `hoodi` – contract: `0x58410Bef803ECd7E63B23664C586A6DB72DAf59c`, genesis: `1065`.
-- `hoodi_stage` – contract: `0x0aaace4e8affc47c6834171c88d342a4abd8f105`, genesis: `101653`.
+- `hoodi` – contract: `0x80b1D93D1b27d0C2f6Bf11F8A29337537De575d2`, genesis: `4186799`.
+- `hoodi_stage` – contract: `0xA1563c18f5d95E82c5BA0512416722EA8243Ae27`, genesis: `4185889`.
 - `local_testnet` – contract: `0xBFfF570853d97636b78ebf262af953308924D3D8`, genesis: `0`.
 
 Env overrides (optional)
